@@ -1,0 +1,185 @@
+.image-container {
+  text-align: center;
+  margin: 20px;
+}
+
+.profile-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 2px solid #ddd;
+  padding: 5px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+
+.student {
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  max-width: 300px;
+  margin: 20px auto;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.student p {
+  margin: 8px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+.student p span {
+  font-weight: bold;
+}
+
+
+/* Container for the messages */
+.message-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f0f2f5;
+  font-family: Arial, sans-serif;
+}
+
+/* Welcome message styling */
+.welcome-message {
+  text-align: center;
+  color: #4caf50;
+}
+
+.welcome-message h1 {
+  font-size: 2.5em;
+  margin: 0;
+}
+
+/* Login prompt styling */
+.login-prompt {
+  text-align: center;
+  color: #f44336;
+}
+
+.login-prompt h2 {
+  font-size: 2em;
+  margin: 0;
+}
+/* List.css */
+
+h3 {
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+ol {
+  list-style-type: decimal;
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 10px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #555;
+}
+
+b {
+  color: #000;
+}
+
+.counter-container {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  margin-top: 50px;
+}
+
+h1 {
+  font-size: 3rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+button {
+  font-size: 1.2rem;
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+button:nth-child(1) {
+  background-color: #ff4c4c;
+  color: white;
+}
+
+button:nth-child(2) {
+  background-color: #4caf50;
+  color: white;
+}
+
+button:nth-child(3) {
+  background-color: #2196f3;
+  color: white;
+}
+
+.diff {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border: 2px solid #4CAF50;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.diff input[type="text"],
+.diff input[type="number"],
+.diff textarea,
+.diff select {
+  width: 100%;
+  padding: 0.8rem;
+  margin: 1rem 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.diff input[type="radio"] {
+  margin-right: 0.5rem;
+}
+
+.diff label {
+  font-size: 1rem;
+  color: #333;
+  margin-right: 1rem;
+}
+
+.diff p {
+  font-size: 1rem;
+  color: #555;
+}
+
+.diff ::placeholder {
+  color: #999;
+}
+
+.diff option {
+  font-size: 1rem;
+}
+
+@media (max-width: 600px) {
+  .diff {
+    padding: 1rem;
+  }
+}
+
+
+
